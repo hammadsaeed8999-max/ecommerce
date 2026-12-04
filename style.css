@@ -1,0 +1,152 @@
+
+/* =========================
+   GLOBAL STYLES
+========================= */
+
+:root {
+    --primary: #155eef;
+    --primary-dark: #1049c7;
+    --dark: #101828;
+    --text: #475467;
+    --light: #f5f8ff;
+    --white: #ffffff;
+    --border: #eaecf0;
+}
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.annosmeny{
+    width: 100%;
+    height: 35px;
+    background-color: var(--dark);
+    color: white;
+    font-weight: bold;
+    text-align: center;
+}
+
+.annosmeny>a{
+    text-decoration: none;
+    color: white;
+    margin-top: 20px;
+}
+
+.nav-container{
+    display: flex;
+    text-align: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.logo>a{
+    font-size: 35px;
+    color: black;
+    list-style: none;
+    text-decoration: none;
+}
+
+.logo>a>span{
+    color: blue;
+    font-weight: 700;
+}
+
+.search-box{
+    display: flex;
+    width: 43%;
+    height: 48px;
+    border: white;
+     border-radius: 8px;
+    overflow: hidden;
+    background: #f9fafb;
+}
+
+.search-box>input{
+    width: 100%;
+    border: none;
+     outline: none;
+    background: transparent;
+    padding: 0 16px;
+    border: 2px solid gold;
+}
+
+.search-box button {
+    width: 55px;
+    border: none;
+    background: var(--primary);
+    color: rgb(20, 15, 169);
+    font-size: 17px;
+    transition: .3s;
+}
+
+.search-box button:hover {
+    background: var(--primary-dark);
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    text-decoration: none;
+}
+
+.nav-links, .icon-btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.nav-links i, .icon-btn {
+    font-size: 19px;
+    text-decoration: none;
+}
+
+.icon-btn {
+    background: none;
+    border: none;
+    color: var(--dark);
+    font-size: 20px;
+}
+
+.cart-btn{
+    background-color: var(--primary);
+    width: 100px;
+    height: 40px;
+}
+
+.cart-btn>span{
+    color: white;
+    font-size: 14px;
+}
+
+.cart-btn>i{
+    color: white;
+    font-size: 14px;
+}
+
+
+
+.cart-count {
+    background-color: white;
+    color: var(--primary);
+    padding: 2px 7px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+/* #cartButton>:hover{
+    background-color: var(--primary-dark);
+} */
+
+
+
+.nav-actions>a>span{
+       text-decoration: none;
+       list-style: none;
+}
